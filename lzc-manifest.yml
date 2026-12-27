@@ -5,8 +5,8 @@ application:
 services:
   horizon:
     # ghcr.io/dockers-x/horizon:latest (auto-built from Thysrael/Horizon)
-    # upstream: ghcr.io/dockers-x/horizon:latest@sha256:02c97d0dd47ac1f9250ff75125570b739c1a882dc5c1c34773ef6afa9bfe38c2
-    image: ghcr.1ms.run/dockers-x/horizon:latest@sha256:02c97d0dd47ac1f9250ff75125570b739c1a882dc5c1c34773ef6afa9bfe38c2
+    # upstream: ghcr.io/dockers-x/horizon:latest@sha256:56c47ac0e16d9ba708716ae40078ab171f22c56c501293616efd7d8ed0abc292
+    image: ghcr.1ms.run/dockers-x/horizon:latest@sha256:56c47ac0e16d9ba708716ae40078ab171f22c56c501293616efd7d8ed0abc292
     environment:
       - TZ=Asia/Shanghai
     binds:
